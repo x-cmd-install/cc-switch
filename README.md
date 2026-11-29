@@ -14,14 +14,14 @@ x install cc-switch
 
 ## Code insight
 
-Total: **650,457** lines of code across **1503** files in the top 5 languages.
+Total: **652,643** lines of code across **1507** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 354,999 | 12,188 | 30,870 | 498 |
-| Tsx | 148,046 | 5,493 | 10,835 | 475 |
-| TypeScript | 85,333 | 7,687 | 5,227 | 421 |
-| Json | 50,629 | 0 | 1 | 106 |
+| Rust | 354,992 | 12,171 | 30,568 | 498 |
+| Tsx | 149,911 | 5,556 | 11,017 | 477 |
+| TypeScript | 85,563 | 7,733 | 5,244 | 422 |
+| Json | 50,707 | 0 | 1 | 107 |
 | Yaml | 5,043 | 9 | 1,259 | 3 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **650,457** lines of code across **1503** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.0.44` (2026-11-27)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 157,723 · **Forks**: 10,309 · **Open issues**: 6,498 · **Contributors**: 406
+- **Stars**: 157,878 · **Forks**: 10,319 · **Open issues**: 6,522 · **Contributors**: 412
 
 ## Totals (cumulative)
 
-- **Releases**: 100 · **Merged PRs**: 1086 · **Open PRs**: 308 · **Closed issues**: 6044 · **Open issues**: 454 · **Commits**: 4013
+- **Releases**: 100 · **Merged PRs**: 1107 · **Open PRs**: 297 · **Closed issues**: 6056 · **Open issues**: 466 · **Commits**: 4042
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 23 | 293 | 103 | 332 | 173 | 654 |
-| last60d | 2026-09-29 | 45 | 500 | 226 | 862 | 333 | 1479 |
-| 90d | 2026-08-30 | 48 | 583 | 268 | 1216 | 387 | 1644 |
-| last180d | 2026-06-01 | 60 | 765 | 308 | 3415 | 435 | 2160 |
-| 360d | 2025-12-03 | 81 | 1031 | 308 | 5765 | 454 | 3259 |
-| last720d | 2024-12-08 | 100 | 1085 | 308 | 6044 | 454 | 4013 |
+| 30d | 2026-10-30 | 23 | 291 | 102 | 322 | 184 | 557 |
+| last60d | 2026-09-30 | 45 | 509 | 219 | 867 | 346 | 1284 |
+| 90d | 2026-08-31 | 48 | 595 | 261 | 1212 | 398 | 1651 |
+| last180d | 2026-06-02 | 59 | 784 | 297 | 3365 | 446 | 2145 |
+| 360d | 2025-12-04 | 81 | 1051 | 297 | 5775 | 466 | 3275 |
+| last720d | 2024-12-09 | 100 | 1106 | 297 | 6056 | 466 | 4042 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for cc-switch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:36:35Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:11:51Z._
