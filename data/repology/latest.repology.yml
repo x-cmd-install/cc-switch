@@ -4,8 +4,8 @@
     - cc-switch
     - cc-switch-debuginfo
   visiblename: cc-switch
-  version: 4.0.44
-  origversion: 4.0.44-alt1
+  version: 4.0.46
+  origversion: 4.0.46-alt1
   status: outdated
   summary: All-in-One Assistant for Claude Code, Codex and Gemini CLI
   maintainers:
@@ -18,8 +18,8 @@
   srcname: cc-switch
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.46
-  origversion: 4.0.46-1
+  version: 4.0.47
+  origversion: 4.0.47-1
   status: newest
   summary: All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI
   maintainers:
@@ -49,7 +49,7 @@
 - repo: homebrew_casks
   srcname: cc-switch
   visiblename: CC Switch
-  version: 4.0.46
+  version: 4.0.47
   origversion: null
   status: newest
   summary: Configuration manager for AI coding agents
@@ -69,7 +69,7 @@
   subrepo: extras
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.46
+  version: 4.0.47
   origversion: null
   status: newest
   licenses:
