@@ -14,14 +14,14 @@ x install cc-switch
 
 ## Code insight
 
-Total: **722,100** lines of code across **1602** files in the top 5 languages.
+Total: **725,458** lines of code across **1607** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 397,127 | 13,202 | 33,131 | 525 |
-| Tsx | 167,448 | 6,042 | 12,306 | 505 |
-| TypeScript | 92,164 | 8,215 | 5,662 | 453 |
-| Json | 53,765 | 0 | 1 | 116 |
+| Rust | 400,164 | 13,290 | 33,336 | 528 |
+| Tsx | 167,682 | 6,054 | 12,316 | 506 |
+| TypeScript | 92,177 | 8,218 | 5,665 | 453 |
+| Json | 53,839 | 0 | 1 | 117 |
 | Yaml | 5,052 | 9 | 1,261 | 3 |
 
 ## Source
@@ -32,56 +32,56 @@ Total: **722,100** lines of code across **1602** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.0.52` (2026-12-10)
-- **Last commit**: 2026-12-12
+- **Latest**: `v4.0.53` (2026-12-12)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 23
 
 ## Popularity
 
-- **Stars**: 160,707 · **Forks**: 10,457 · **Open issues**: 6,750 · **Contributors**: 454
+- **Stars**: 160,877 · **Forks**: 10,466 · **Open issues**: 6,769 · **Contributors**: 456
 
 ## Totals (cumulative)
 
-- **Releases**: 108 · **Merged PRs**: 1226 · **Open PRs**: 251 · **Closed issues**: 6267 · **Open issues**: 483 · **Commits**: 4332
+- **Releases**: 109 · **Merged PRs**: 1232 · **Open PRs**: 252 · **Closed issues**: 6281 · **Open issues**: 488 · **Commits**: 4354
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 23 | 304 | 84 | 341 | 186 | 694 |
-| last60d | 2026-10-13 | 42 | 520 | 183 | 868 | 326 | 1407 |
-| 90d | 2026-09-13 | 54 | 673 | 214 | 1242 | 415 | 1890 |
-| last180d | 2026-06-15 | 65 | 869 | 251 | 3103 | 460 | 2376 |
-| 360d | 2025-12-17 | 89 | 1158 | 251 | 5943 | 483 | 3531 |
-| last720d | 2024-12-22 | 100 | 1225 | 251 | 6267 | 483 | 4332 |
+| 30d | 2026-11-13 | 22 | 302 | 90 | 339 | 191 | 555 |
+| last60d | 2026-10-14 | 42 | 510 | 188 | 851 | 329 | 1221 |
+| 90d | 2026-09-14 | 55 | 674 | 215 | 1238 | 420 | 1895 |
+| last180d | 2026-06-16 | 66 | 871 | 252 | 3072 | 465 | 2372 |
+| 360d | 2025-12-18 | 90 | 1164 | 252 | 5953 | 488 | 3512 |
+| last720d | 2024-12-23 | 100 | 1231 | 252 | 6281 | 488 | 4354 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [CC-Switch-v4.0.52-Linux-arm64.AppImage](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.AppImage) | 93.7 MiB | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-arm64.AppImage.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.AppImage.sig) | 444 B | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-arm64.deb](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.deb) | 20.9 MiB | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-arm64.deb.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.deb.sig) | 436 B | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-arm64.rpm](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.rpm) | 20.9 MiB | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-arm64.rpm.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-arm64.rpm.sig) | 440 B | `native/linux/arm64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.AppImage](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.AppImage) | 96.5 MiB | `native/linux/x64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.AppImage.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.AppImage.sig) | 444 B | `native/linux/x64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.deb](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.deb) | 21.9 MiB | `native/linux/x64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.deb.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.deb.sig) | 436 B | `native/linux/x64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.rpm](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.rpm) | 21.9 MiB | `native/linux/x64` |
-| [CC-Switch-v4.0.52-Linux-x86_64.rpm.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Linux-x86_64.rpm.sig) | 440 B | `native/linux/x64` |
-| [CC-Switch-v4.0.52-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.dmg) | 43.6 MiB | `native/darwin/x64` |
-| [CC-Switch-v4.0.52-macOS.tar.gz](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.tar.gz) | 44.8 MiB | `native/darwin/x64` |
-| [CC-Switch-v4.0.52-macOS.tar.gz.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.tar.gz.sig) | 428 B | `native/darwin/x64` |
-| [CC-Switch-v4.0.52-macOS.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.zip) | 43.7 MiB | `native/darwin/x64` |
-| [CC-Switch-v4.0.52-Windows-arm64-Portable.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64-Portable.zip) | 20.7 MiB | `native/win/arm64` |
-| [CC-Switch-v4.0.52-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64.msi) | 20.7 MiB | `native/win/arm64` |
-| [CC-Switch-v4.0.52-Windows-arm64.msi.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-arm64.msi.sig) | 444 B | `native/win/arm64` |
-| [CC-Switch-v4.0.52-Windows-Portable.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows-Portable.zip) | 21.8 MiB | `native/win/x64` |
-| [CC-Switch-v4.0.52-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows.msi) | 21.6 MiB | `native/win/x64` |
-| [CC-Switch-v4.0.52-Windows.msi.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-Windows.msi.sig) | 440 B | `native/win/x64` |
-| [latest.json](https://github.com/farion1231/cc-switch/releases/download/v4.0.52/latest.json) | 5.9 KiB | `other` |
+| [CC-Switch-v4.0.53-Linux-arm64.AppImage](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.AppImage) | 93.9 MiB | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-arm64.AppImage.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.AppImage.sig) | 444 B | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-arm64.deb](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.deb) | 21.1 MiB | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-arm64.deb.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.deb.sig) | 436 B | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-arm64.rpm](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.rpm) | 21.1 MiB | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-arm64.rpm.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-arm64.rpm.sig) | 440 B | `native/linux/arm64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.AppImage](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.AppImage) | 96.6 MiB | `native/linux/x64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.AppImage.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.AppImage.sig) | 444 B | `native/linux/x64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.deb](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.deb) | 22.1 MiB | `native/linux/x64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.deb.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.deb.sig) | 436 B | `native/linux/x64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.rpm](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.rpm) | 22.1 MiB | `native/linux/x64` |
+| [CC-Switch-v4.0.53-Linux-x86_64.rpm.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Linux-x86_64.rpm.sig) | 440 B | `native/linux/x64` |
+| [CC-Switch-v4.0.53-macOS.dmg](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.dmg) | 44.0 MiB | `native/darwin/x64` |
+| [CC-Switch-v4.0.53-macOS.tar.gz](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.tar.gz) | 45.2 MiB | `native/darwin/x64` |
+| [CC-Switch-v4.0.53-macOS.tar.gz.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.tar.gz.sig) | 428 B | `native/darwin/x64` |
+| [CC-Switch-v4.0.53-macOS.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-macOS.zip) | 44.0 MiB | `native/darwin/x64` |
+| [CC-Switch-v4.0.53-Windows-arm64-Portable.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows-arm64-Portable.zip) | 20.9 MiB | `native/win/arm64` |
+| [CC-Switch-v4.0.53-Windows-arm64.msi](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows-arm64.msi) | 20.9 MiB | `native/win/arm64` |
+| [CC-Switch-v4.0.53-Windows-arm64.msi.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows-arm64.msi.sig) | 444 B | `native/win/arm64` |
+| [CC-Switch-v4.0.53-Windows-Portable.zip](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows-Portable.zip) | 22.0 MiB | `native/win/x64` |
+| [CC-Switch-v4.0.53-Windows.msi](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows.msi) | 21.8 MiB | `native/win/x64` |
+| [CC-Switch-v4.0.53-Windows.msi.sig](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/CC-Switch-v4.0.53-Windows.msi.sig) | 440 B | `native/win/x64` |
+| [latest.json](https://github.com/farion1231/cc-switch/releases/download/v4.0.53/latest.json) | 5.9 KiB | `other` |
 
 ## Improve this data
 
@@ -92,4 +92,4 @@ Install metadata for cc-switch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:42:50Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:18:01Z._
