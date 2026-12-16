@@ -38,22 +38,22 @@ Total: **750,268** lines of code across **1638** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 161,538 · **Forks**: 10,500 · **Open issues**: 6,806 · **Contributors**: 466
+- **Stars**: 161,792 · **Forks**: 10,509 · **Open issues**: 6,813 · **Contributors**: 465
 
 ## Totals (cumulative)
 
-- **Releases**: 112 · **Merged PRs**: 1255 · **Open PRs**: 257 · **Closed issues**: 6308 · **Open issues**: 498 · **Commits**: 4434
+- **Releases**: 112 · **Merged PRs**: 1252 · **Open PRs**: 270 · **Closed issues**: 6305 · **Open issues**: 508 · **Commits**: 4434
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 24 | 283 | 99 | 349 | 194 | 635 |
-| last60d | 2026-10-16 | 43 | 504 | 195 | 816 | 331 | 1301 |
-| 90d | 2026-09-16 | 58 | 691 | 222 | 1239 | 430 | 1975 |
-| last180d | 2026-06-18 | 69 | 890 | 257 | 3050 | 474 | 2452 |
-| 360d | 2025-12-20 | 92 | 1186 | 257 | 5968 | 498 | 3592 |
-| last720d | 2024-12-25 | 100 | 1254 | 257 | 6308 | 498 | 4434 |
+| 30d | 2026-11-16 | 24 | 250 | 113 | 335 | 201 | 634 |
+| last60d | 2026-10-17 | 42 | 497 | 200 | 802 | 337 | 1299 |
+| 90d | 2026-09-17 | 58 | 689 | 234 | 1231 | 436 | 1973 |
+| last180d | 2026-06-19 | 69 | 886 | 270 | 3034 | 484 | 2449 |
+| 360d | 2025-12-21 | 91 | 1176 | 270 | 5961 | 508 | 3589 |
+| last720d | 2024-12-26 | 100 | 1251 | 270 | 6305 | 508 | 4434 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for cc-switch lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:28:48Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:22:44Z._
