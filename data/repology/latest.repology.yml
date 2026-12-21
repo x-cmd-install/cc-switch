@@ -42,9 +42,9 @@
 - repo: chocolatey
   binname: cc-switch
   visiblename: CC Switch
-  version: 4.0.54
+  version: 4.0.59
   origversion: null
-  status: outdated
+  status: newest
   summary: CC Switch is a desktop assistant for switching between coding agents such as Claude Code, Codex and OpenCode.
 - repo: homebrew_casks
   srcname: cc-switch
