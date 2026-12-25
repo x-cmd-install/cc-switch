@@ -1,0 +1,176 @@
+about:
+  description: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+  license: MIT
+  homepage: https://ccswitch.io
+  head: ec229fe
+  archived: false
+  latestVersion: "v4.0.61"
+  latestRelease: "v4.0.61"
+  latestPrerelease: "v4.0.3"
+  collectedAt: 2026-12-25T05:46:09Z
+timeline:
+  created: 2025-08-04
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
+  lastPrerelease: 2026-10-06
+popularity:
+  star: 163878
+  watcher: 284
+  fork: 10615
+  release: 117
+  contributor: 484
+  pullRequest: 3563
+  issue: 6970
+language:
+  Rust: 19543400
+  TypeScript: 10871400
+  HTML: 176592
+  CSS: 28733
+  JavaScript: 15774
+  Python: 3578
+  Handlebars: 746
+totalBytes: 30640223
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 21
+    mergedPR: 196
+    openPR: 133
+    closedIssue: 309
+    openIssue: 205
+    commit: 578
+  last60d:
+    since: 2026-10-26
+    release: 41
+    mergedPR: 502
+    openPR: 199
+    closedIssue: 714
+    openIssue: 337
+    commit: 1252
+  last90d:
+    since: 2026-09-26
+    release: 62
+    mergedPR: 733
+    openPR: 267
+    closedIssue: 1254
+    openIssue: 452
+    commit: 2051
+  last180d:
+    since: 2026-06-28
+    release: 73
+    mergedPR: 948
+    openPR: 304
+    closedIssue: 2955
+    openIssue: 504
+    commit: 2547
+  last360d:
+    since: 2025-12-30
+    release: 95
+    mergedPR: 1238
+    openPR: 304
+    closedIssue: 6050
+    openIssue: 524
+    commit: 3706
+  last720d:
+    since: 2025-01-04
+    release: 100
+    mergedPR: 1324
+    openPR: 304
+    closedIssue: 6446
+    openIssue: 524
+    commit: 4577
+total:
+  release: 117
+  mergedPR: 1325
+  openPR: 304
+  closedIssue: 6446
+  openIssue: 524
+  commit: 4577
+---
+path: /home/runner/.x-repo/github.com/farion1231/cc-switch
+collectedAt: 2026-12-25T05:46:26Z
+loc:
+  Rust:
+    code: 431726
+    comments: 19635
+    blanks: 35221
+    files: 542
+  Tsx:
+    code: 185336
+    comments: 6318
+    blanks: 13348
+    files: 540
+  TypeScript:
+    code: 100228
+    comments: 8605
+    blanks: 6026
+    files: 470
+  Json:
+    code: 55468
+    comments: 0
+    blanks: 1
+    files: 126
+  Yaml:
+    code: 5052
+    comments: 9
+    blanks: 1261
+    files: 3
+  Toml:
+    code: 3155
+    comments: 36
+    blanks: 255
+    files: 7
+  Html:
+    code: 1549
+    comments: 18
+    blanks: 45
+    files: 4
+  Css:
+    code: 765
+    comments: 96
+    blanks: 105
+    files: 2
+  Svg:
+    code: 655
+    comments: 30
+    blanks: 14
+    files: 89
+  JavaScript:
+    code: 408
+    comments: 35
+    blanks: 18
+    files: 4
+  Python:
+    code: 75
+    comments: 5
+    blanks: 8
+    files: 1
+  Xml:
+    code: 22
+    comments: 0
+    blanks: 3
+    files: 1
+  Handlebars:
+    code: 20
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 52390
+    blanks: 29019
+    files: 422
+  Text:
+    code: 0
+    comments: 233
+    blanks: 19
+    files: 15
+total:
+  code: 788120
+  comments: 105592
+  blanks: 87252
+  files: 2227
+---
+
+---

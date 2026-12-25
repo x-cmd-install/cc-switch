@@ -18,8 +18,8 @@
   srcname: cc-switch
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.60
-  origversion: 4.0.60-1
+  version: 4.0.61
+  origversion: 4.0.61-1
   status: newest
   summary: All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI
   maintainers:
@@ -31,9 +31,9 @@
   srcname: cc-switch-bin
   binname: cc-switch-bin
   visiblename: cc-switch-bin
-  version: 4.0.59
-  origversion: 4.0.59-1
-  status: outdated
+  version: 4.0.61
+  origversion: 4.0.61-1
+  status: newest
   summary: A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
   maintainers:
     - czyt@aur
@@ -49,7 +49,7 @@
 - repo: homebrew_casks
   srcname: cc-switch
   visiblename: CC Switch
-  version: 4.0.60
+  version: 4.0.61
   origversion: null
   status: newest
   summary: Configuration manager for AI coding agents
@@ -81,8 +81,33 @@
   subrepo: extras
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.60
+  version: 4.0.61
   origversion: null
   status: newest
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: cc-switch
+  binname: cc-switch
+  visiblename: cc-switch
+  version: 4.0.60
+  origversion: 4.0.60-1
+  status: outdated
+  summary: All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI
+  maintainers:
+    - hottea@aur
+    - lilac@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: cc-switch-bin
+  binname: cc-switch-bin
+  visiblename: cc-switch-bin
+  version: 4.0.60
+  origversion: 4.0.60-1
+  status: outdated
+  summary: A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
+  maintainers:
+    - czyt@aur
   licenses:
     - MIT
