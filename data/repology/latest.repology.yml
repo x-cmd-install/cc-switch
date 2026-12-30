@@ -4,8 +4,8 @@
     - cc-switch
     - cc-switch-debuginfo
   visiblename: cc-switch
-  version: 4.0.57
-  origversion: 4.0.57-alt1
+  version: 4.0.59
+  origversion: 4.0.59-alt1
   status: outdated
   summary: All-in-One Assistant for Claude Code, Codex and Gemini CLI
   maintainers:
@@ -18,9 +18,9 @@
   srcname: cc-switch
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.61
-  origversion: 4.0.61-1
-  status: newest
+  version: 4.0.64
+  origversion: 4.0.64-1
+  status: outdated
   summary: All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI
   maintainers:
     - hottea@aur
@@ -31,8 +31,8 @@
   srcname: cc-switch-bin
   binname: cc-switch-bin
   visiblename: cc-switch-bin
-  version: 4.0.61
-  origversion: 4.0.61-1
+  version: 4.0.65
+  origversion: 4.0.65-1
   status: newest
   summary: A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
   maintainers:
@@ -42,14 +42,14 @@
 - repo: chocolatey
   binname: cc-switch
   visiblename: CC Switch
-  version: 4.0.59
+  version: 4.0.64
   origversion: null
   status: outdated
   summary: CC Switch is a desktop assistant for switching between coding agents such as Claude Code, Codex and OpenCode.
 - repo: homebrew_casks
   srcname: cc-switch
   visiblename: CC Switch
-  version: 4.0.61
+  version: 4.0.65
   origversion: null
   status: newest
   summary: Configuration manager for AI coding agents
@@ -81,7 +81,7 @@
   subrepo: extras
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.61
+  version: 4.0.65
   origversion: null
   status: newest
   licenses:
@@ -90,8 +90,8 @@
   srcname: cc-switch
   binname: cc-switch
   visiblename: cc-switch
-  version: 4.0.60
-  origversion: 4.0.60-1
+  version: 4.0.64
+  origversion: 4.0.64-1
   status: outdated
   summary: All-in-One assistant tool for Claude Code, Codex, OpenCode, openclaw & Gemini CLI
   maintainers:
@@ -103,8 +103,8 @@
   srcname: cc-switch-bin
   binname: cc-switch-bin
   visiblename: cc-switch-bin
-  version: 4.0.60
-  origversion: 4.0.60-1
+  version: 4.0.63
+  origversion: 4.0.63-1
   status: outdated
   summary: A cross-platform desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
   maintainers:

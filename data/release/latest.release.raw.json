@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 104688136,
       "digest": "sha256:e7e4ac562d536d11317531d7f507d43b57439d991d0d787d372dd14e155a5dee",
-      "download_count": 342,
+      "download_count": 1568,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:20Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 444,
       "digest": "sha256:08a3a03582f9a7e833a3acf42ca6dc4c7d12d61d601c8f97acf815e9b306183e",
-      "download_count": 21,
+      "download_count": 58,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.AppImage.sig"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29460234,
       "digest": "sha256:6a3f640702e99bb91aaebf5a64901ff5485e12f8fe5ffd3c8dc2d888feb9a3db",
-      "download_count": 269,
+      "download_count": 1288,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:18Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 436,
       "digest": "sha256:3263c53333ae46467ec8620a3f6a3259a5b9331af66d16e0667ec85831d639b2",
-      "download_count": 21,
+      "download_count": 45,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.deb.sig"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 29459097,
       "digest": "sha256:e2e951470b743e0c6b3a875111ffef0bd970be6ff89d4d3eac5415a0bbc4bede",
-      "download_count": 29,
+      "download_count": 88,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:18Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 440,
       "digest": "sha256:8786d6705dda180edb92d7851e0e37e4430cc50ef7b652ee440a1d14a4053118",
-      "download_count": 17,
+      "download_count": 39,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-arm64.rpm.sig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104458744,
       "digest": "sha256:8cefd5abb3753d4c8b8b16ed620ab7448b28161ee2478cecda6489fa87b7d388",
-      "download_count": 309,
+      "download_count": 1435,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:20Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.AppImage"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 444,
       "digest": "sha256:919bd3478fb1b69fc66b7f751babc5dc6f22f07a32b3c1841cb2d920f26d3a3d",
-      "download_count": 17,
+      "download_count": 45,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.AppImage.sig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 26753730,
       "digest": "sha256:c378e9d9d37964aab45045eca108d2cdf76c957fdbe770cd677e49e6e63eeac0",
-      "download_count": 435,
+      "download_count": 2353,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:18Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 436,
       "digest": "sha256:23e5d0f57117ab65b919b4dd93034c043abf7e7990b5584ba48a9df9419ea3ee",
-      "download_count": 24,
+      "download_count": 65,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.deb.sig"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 26763390,
       "digest": "sha256:75882e610854e1787f9d030cfb195685ba8ab474d5018726fe845cee25bb947e",
-      "download_count": 43,
+      "download_count": 115,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:18Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 440,
       "digest": "sha256:debff5e9ea086985f1af94ba2e813a5ee360f3d71c1a90912b17d85352d7356f",
-      "download_count": 15,
+      "download_count": 35,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Linux-x86_64.rpm.sig"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 52801039,
       "digest": "sha256:417b9eb6db991388e34518d0eb56e8ddc05d3319aab8b964c6c870e3fa1eafa5",
-      "download_count": 8718,
+      "download_count": 40144,
       "created_at": "2026-12-29T00:47:19Z",
       "updated_at": "2026-12-29T00:47:22Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.dmg"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 54094292,
       "digest": "sha256:8d25779ee5893fc10ce31036aa96bfdda01e18393c92c3fa7ca62d21a104de6d",
-      "download_count": 302,
+      "download_count": 891,
       "created_at": "2026-12-29T00:47:19Z",
       "updated_at": "2026-12-29T00:47:40Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 428,
       "digest": "sha256:e83b65a206b00ef944c09ab1412a0eb43cb72d8d8cb8edf5a89785b414ef872d",
-      "download_count": 17,
+      "download_count": 39,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.tar.gz.sig"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 52996979,
       "digest": "sha256:1741a4eb380d530d1ebe5013b4792866b569f936eb9c588ea2e798f4f13fb5bd",
-      "download_count": 123,
+      "download_count": 371,
       "created_at": "2026-12-29T00:47:20Z",
       "updated_at": "2026-12-29T00:47:37Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-macOS.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 20787912,
       "digest": "sha256:1ac272869ff1c282696a62455331e8ed32d899f2715971c178577847143498ce",
-      "download_count": 208,
+      "download_count": 687,
       "created_at": "2026-12-29T00:47:18Z",
       "updated_at": "2026-12-29T00:47:30Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-arm64-Portable.zip"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 20774912,
       "digest": "sha256:438d4e9fd9a8cf75a510f39088fe86355e35aad372e22347d4d009365fdb089b",
-      "download_count": 611,
+      "download_count": 2405,
       "created_at": "2026-12-29T00:47:18Z",
       "updated_at": "2026-12-29T00:47:22Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-arm64.msi"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 444,
       "digest": "sha256:497ae3fe140df90d50db1b262977676f5375264f05a8ef50b0aa7feef5170dbe",
-      "download_count": 34,
+      "download_count": 110,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-arm64.msi.sig"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 21604275,
       "digest": "sha256:153bba336f0b1b8cd6074115defc1940ad5a993c267b0b8b2334361410941800",
-      "download_count": 1287,
+      "download_count": 4417,
       "created_at": "2026-12-29T00:47:17Z",
       "updated_at": "2026-12-29T00:47:28Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows-Portable.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 21446656,
       "digest": "sha256:0e80539a356f379b5d41bb377df19e04b440a5497c3936594fbece031dff3efa",
-      "download_count": 3810,
+      "download_count": 13364,
       "created_at": "2026-12-29T00:47:19Z",
       "updated_at": "2026-12-29T00:47:20Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows.msi"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 440,
       "digest": "sha256:0fd624a260cf57565871d0764ac5343ef410e6bc28bd392d855ba49c38a01c8c",
-      "download_count": 107,
+      "download_count": 318,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/CC-Switch-v4.0.65-Windows.msi.sig"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 6026,
       "digest": "sha256:01f7b15eb85ec66d0c3285b3d3c3b14c5e604d746a6e41a6061903f153b5e1dc",
-      "download_count": 6854,
+      "download_count": 25154,
       "created_at": "2026-12-29T00:47:16Z",
       "updated_at": "2026-12-29T00:47:17Z",
       "browser_download_url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.65/latest.json"
