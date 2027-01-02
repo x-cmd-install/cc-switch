@@ -2,29 +2,29 @@ about:
   description: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
   license: MIT
   homepage: https://ccswitch.io
-  head: 39a86ea
+  head: da19bdb
   archived: false
   latestVersion: "v4.0.67"
   latestRelease: "v4.0.67"
   latestPrerelease: "v4.0.3"
-  collectedAt: 2027-01-01T06:35:11Z
+  collectedAt: 2027-01-02T05:54:27Z
 timeline:
   created: 2025-08-04
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-31
   lastRelease: 2026-12-31
   lastPrerelease: 2026-10-06
 popularity:
-  star: 165576
+  star: 165721
   watcher: 286
-  fork: 10709
+  fork: 10713
   release: 123
-  contributor: 529
-  pullRequest: 3692
-  issue: 7109
+  contributor: 539
+  pullRequest: 3705
+  issue: 7118
 language:
-  Rust: 21485309
-  TypeScript: 11708035
+  Rust: 21708833
+  TypeScript: 11797744
   HTML: 176593
   CSS: 32412
   JavaScript: 14189
@@ -32,84 +32,84 @@ language:
   PowerShell: 1760
   Shell: 1551
   Handlebars: 746
-totalBytes: 33424173
+totalBytes: 33737406
 recent:
   last30d:
-    since: 2026-12-02
-    release: 21
+    since: 2026-12-03
+    release: 20
     mergedPR: 187
-    openPR: 127
+    openPR: 130
     closedIssue: 311
-    openIssue: 200
-    commit: 645
+    openIssue: 197
+    commit: 689
   last60d:
-    since: 2026-11-02
-    release: 43
-    mergedPR: 521
-    openPR: 192
-    closedIssue: 726
-    openIssue: 335
-    commit: 1369
+    since: 2026-11-03
+    release: 42
+    mergedPR: 516
+    openPR: 198
+    closedIssue: 724
+    openIssue: 327
+    commit: 1413
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 68
-    mergedPR: 767
-    openPR: 264
-    closedIssue: 1333
-    openIssue: 456
-    commit: 2131
+    mergedPR: 765
+    openPR: 267
+    closedIssue: 1338
+    openIssue: 450
+    commit: 2175
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 78
-    mergedPR: 1006
+    mergedPR: 1015
     openPR: 284
-    closedIssue: 2901
-    openIssue: 510
-    commit: 2755
+    closedIssue: 2889
+    openIssue: 502
+    commit: 2799
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1303
+    mergedPR: 1313
     openPR: 284
-    closedIssue: 6157
-    openIssue: 532
-    commit: 3921
+    closedIssue: 6169
+    openIssue: 524
+    commit: 3965
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 1393
+    mergedPR: 1403
     openPR: 284
-    closedIssue: 6577
-    openIssue: 532
-    commit: 4826
+    closedIssue: 6594
+    openIssue: 524
+    commit: 4870
 total:
   release: 123
-  mergedPR: 1394
+  mergedPR: 1404
   openPR: 284
-  closedIssue: 6577
-  openIssue: 532
-  commit: 4826
+  closedIssue: 6594
+  openIssue: 524
+  commit: 4870
 ---
 path: /home/runner/.x-repo/github.com/farion1231/cc-switch
-collectedAt: 2027-01-01T06:35:29Z
+collectedAt: 2027-01-02T05:54:47Z
 loc:
   Rust:
-    code: 474995
-    comments: 21061
-    blanks: 38097
-    files: 578
+    code: 479970
+    comments: 21113
+    blanks: 38434
+    files: 580
   Tsx:
-    code: 200194
-    comments: 6799
-    blanks: 14288
-    files: 581
+    code: 202013
+    comments: 6827
+    blanks: 14397
+    files: 587
   TypeScript:
-    code: 107481
-    comments: 9124
-    blanks: 6526
-    files: 499
+    code: 107926
+    comments: 9171
+    blanks: 6563
+    files: 503
   Json:
-    code: 61254
+    code: 61609
     comments: 0
     blanks: 1
     files: 133
@@ -170,8 +170,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 54250
-    blanks: 29868
+    comments: 54331
+    blanks: 29916
     files: 442
   Text:
     code: 0
@@ -179,11 +179,11 @@ loc:
     blanks: 19
     files: 15
 total:
-  code: 859414
-  comments: 111200
-  blanks: 92526
-  files: 2364
+  code: 867008
+  comments: 111513
+  blanks: 93069
+  files: 2376
 ---
 
 ---
-{"id":505498183,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPYG9FM4eIUpH","tag_name":"v4.0.67","target_commitish":"main","name":"CC Switch v4.0.67","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T14:44:41Z","updated_at":"2026-12-31T15:04:00Z","published_at":"2026-12-31T15:02:47Z","assets":[{"id":978654405,"node_id":"RA_kwDOPYG9FM46VRTF","name":"CC-Switch-v4.0.67-Linux-arm64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105019912,"digest":"sha256:c8517f17aa40e9af93070118c5444b64efd1369fbb7735672629559597d123da","download_count":508,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:03:09Z"},{"id":978654404,"node_id":"RA_kwDOPYG9FM46VRTE","name":"CC-Switch-v4.0.67-Linux-arm64.AppImage.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:0160f0ea0ebce75c050085b42979c1bd7bcbc3d9d9ab6cbdd3fd7cef1c9fffd2","download_count":30,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654406,"node_id":"RA_kwDOPYG9FM46VRTG","name":"CC-Switch-v4.0.67-Linux-arm64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":29789632,"digest":"sha256:d822321312b5193cb9ee113a50a9a84e2702064b22e08ece32b5f1e0335c35be","download_count":491,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:56Z"},{"id":978654413,"node_id":"RA_kwDOPYG9FM46VRTN","name":"CC-Switch-v4.0.67-Linux-arm64.deb.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":436,"digest":"sha256:7bf04d2b9fb588809e1f1a58ff313680a783efc682695cbfc400d7554e6068be","download_count":26,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654402,"node_id":"RA_kwDOPYG9FM46VRTC","name":"CC-Switch-v4.0.67-Linux-arm64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":29795692,"digest":"sha256:d6df576e8e182bea9bcc275fb696e89ba0f2aa8615461d41e3161f1829632e3b","download_count":44,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654409,"node_id":"RA_kwDOPYG9FM46VRTJ","name":"CC-Switch-v4.0.67-Linux-arm64.rpm.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:dc3c29ae5dfaa44916c635dda461b73197571efc0e9569fce60119cb5995b506","download_count":26,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654423,"node_id":"RA_kwDOPYG9FM46VRTX","name":"CC-Switch-v4.0.67-Linux-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":104811000,"digest":"sha256:5fd801f436cab601a9b184d096ce065078eae6d23303e1210b95c6d8ea6b76af","download_count":563,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:03:03Z"},{"id":978654412,"node_id":"RA_kwDOPYG9FM46VRTM","name":"CC-Switch-v4.0.67-Linux-x86_64.AppImage.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:99e9428b09c219f9dd2ef574b7448b7d673736ddd2af3ece2f4c4cdc1dfe26b9","download_count":28,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654414,"node_id":"RA_kwDOPYG9FM46VRTO","name":"CC-Switch-v4.0.67-Linux-x86_64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":27159540,"digest":"sha256:fc0ee230b6b1677ce7420b8b0852416ef81236bb6715ae91db0b0881827cccc6","download_count":814,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654415,"node_id":"RA_kwDOPYG9FM46VRTP","name":"CC-Switch-v4.0.67-Linux-x86_64.deb.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":436,"digest":"sha256:fcc404748ee02b6f0cc5d0fd91cd896fa66a4f5a3a870ca8ca76835cd58d4662","download_count":30,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654408,"node_id":"RA_kwDOPYG9FM46VRTI","name":"CC-Switch-v4.0.67-Linux-x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":27165574,"digest":"sha256:6e1aa581b684663efa2e6e43d796b109d03992684bd94dab8805b3bd47f00e2f","download_count":49,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654410,"node_id":"RA_kwDOPYG9FM46VRTK","name":"CC-Switch-v4.0.67-Linux-x86_64.rpm.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:07148543536441946355ef059e77a98d32848dcdd7d94de168bb803c8a66c3ac","download_count":22,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654586,"node_id":"RA_kwDOPYG9FM46VRV6","name":"CC-Switch-v4.0.67-macOS.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":53446266,"digest":"sha256:ecbd8626c80b88962cf1178eea88654a99b7a9109313ad081f61ca8b49167465","download_count":18031,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:55Z"},{"id":978654609,"node_id":"RA_kwDOPYG9FM46VRWR","name":"CC-Switch-v4.0.67-macOS.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54754554,"digest":"sha256:d1e29a3f0ef6c1f732e0966e4530bc3becb9ac24a4ea2440173d3a4314e074bc","download_count":250,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:03:06Z"},{"id":978654417,"node_id":"RA_kwDOPYG9FM46VRTR","name":"CC-Switch-v4.0.67-macOS.tar.gz.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":428,"digest":"sha256:39fa3a27a18277d674cea8be334dc564f13beda137b8acc6edac3c6cf91723a6","download_count":25,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654711,"node_id":"RA_kwDOPYG9FM46VRX3","name":"CC-Switch-v4.0.67-macOS.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":53649120,"digest":"sha256:eca425c6176bbfe4306cb696c882dba704a7f77dbb649286ddf83b80434a8b0d","download_count":130,"created_at":"2026-12-31T15:02:53Z","updated_at":"2026-12-31T15:02:55Z"},{"id":978654476,"node_id":"RA_kwDOPYG9FM46VRUM","name":"CC-Switch-v4.0.67-Windows-arm64-Portable.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":21046956,"digest":"sha256:7db5c96a22c9c83ca40b0a90d0f3040fe9eb251bfb9a15c3fe893dd13e9ac5df","download_count":133,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:59Z"},{"id":978654578,"node_id":"RA_kwDOPYG9FM46VRVy","name":"CC-Switch-v4.0.67-Windows-arm64.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":21032960,"digest":"sha256:9132fca9c50b8642d0ef84c61af099c90fe42e63e9320d59989c41a416ebd66c","download_count":735,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:52Z"},{"id":978654418,"node_id":"RA_kwDOPYG9FM46VRTS","name":"CC-Switch-v4.0.67-Windows-arm64.msi.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:ae6638f0201f06f9061138f534cfcd2c868396a9de2c872920c3776df57b609e","download_count":39,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654469,"node_id":"RA_kwDOPYG9FM46VRUF","name":"CC-Switch-v4.0.67-Windows-Portable.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":21888066,"digest":"sha256:e32bc26f957fb1c865ff6ce5ca76b4d9d9c443fbf5505f1705f82af2c614720e","download_count":1125,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654576,"node_id":"RA_kwDOPYG9FM46VRVw","name":"CC-Switch-v4.0.67-Windows.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":21729280,"digest":"sha256:41d22ee21cb89a9ace6f6b393b387c3022f24c83bfd7de5b97746d241bbcc544","download_count":3197,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:53Z"},{"id":978654416,"node_id":"RA_kwDOPYG9FM46VRTQ","name":"CC-Switch-v4.0.67-Windows.msi.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:727fdb6d0b53c816da51f606b2e05ced136dbec13ecc9d89afde79456b07dd56","download_count":92,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654513,"node_id":"RA_kwDOPYG9FM46VRUx","name":"latest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":6026,"digest":"sha256:3cdbf3c2c73672996174fd4b4f26995718080122421cc8f929bb75347c44bc4c","download_count":7533,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:51Z"}],"body":"# CC Switch v4.0.67\n\n年底了，CC Switch 可以为你生成一份年度报告，回顾这一年用 AI 编程的情况，还能存成海报分享。供应商也可以单独设置代理了，需要代理的走代理，其他的不受影响。\n\nQoder CLI 的缓存命中率只显示一半、费用偏高，Codex 压缩时切换模型后用量记错模型，以及 Skill 导入失败后留下不完整的文件，也都修好了。\n\n**[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.67-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.67-ja.md)**\n\n---\n\n## 年度报告\n\n[#11190](https://github.com/farion1231/cc-switch/pull/11190)，实现 [#10676](https://github.com/farion1231/cc-switch/issues/10676)\n\n- **在哪里打开**：「设置 → 关于」里的「年度报告」。更新后弹出的更新摘要里也有入口。\n- **能看到什么**：全年的 Token 总量、每天的活跃情况、一天里最忙的时段、常用的工具和模型，还有 AI 替你跑了多少条命令、提交了多少次代码。最后会根据使用习惯点亮徽章、生成一段画像，语气可以选「中性」或「锐评」。\n- **分享海报**：可以保存成 PNG 或直接复制图片，有浅色和深色两种。\n- **数据只来自本机，不上传**：命令只统计类别和次数，不保存内容。\n- **统计范围**：命令、提交、MCP、Skill 等次数只包含 Claude Code 和 Codex，并且只能从还在本机的会话日志里统计。更新后第一次统计要读完这些日志，日志多时需要等一会儿。\n\n## 供应商单独设置代理\n\n[#9348](https://github.com/farion1231/cc-switch/pull/9348)、[#11197](https://github.com/farion1231/cc-switch/pull/11197)，见 [#9673](https://github.com/farion1231/cc-switch/issues/9673)\n\n编辑第三方供应商，在「代理地址」里填这家要走的代理，支持 http、https、socks5 和 socks5h，用户名和密码可选。Claude Code、Codex、Grok Build 和 Antigravity 的这一项在「高级选项」里。使用前请注意：\n\n- **全局代理优先**：「设置 → 网络」里填了全局出站代理，各家单独设置的代理就不生效。想按供应商区分，请先清空全局代理。没有单独设置的供应商跟随系统代理。\n- **直连模式下，对话不走这个代理**：它只对 CC Switch 发出的请求生效，包括经路由或聚合转发的请求、测速、获取模型列表和用量查询。直连时，Claude Code、Codex 等应用自己连接供应商；想让对话也走代理，请使用路由或聚合模式。\n\n## 用量统计\n\n- **Qoder CLI 的缓存命中率只有实际的一半，费用偏高**（见 [#11187](https://github.com/farion1231/cc-switch/issues/11187)）：使用 Anthropic 协议的供应商时，缓存的 Token 被算了两遍。更新后会自动重新扫描 Qoder 的会话日志并改正，但已经汇总成每日数据的旧记录（默认是 30 天以前的），以及会话日志已经删除的记录，不会改动。\n- **Codex 切换模型后，用量记到了新模型上**（见 [#11188](https://github.com/farion1231/cc-switch/issues/11188)）：请求还没结束就切换模型时，比如 `/compact` 压缩期间，这次用量会按新选的模型计价。现在按实际使用的模型记录。已经导入的记录不会改动。\n- **导入的模型价格无法保存**（[#11182](https://github.com/farion1231/cc-switch/pull/11182)，修复 [#11181](https://github.com/farion1231/cc-switch/issues/11181)）：从 models.dev 等来源导入的价格超过 4 位小数时，编辑后点保存没有反应。OpenClaw 供应商的模型价格也有同样的问题，都已修复。\n- **Claude Code 的用量记录里「模型」一列是空的**（见 [#7160](https://github.com/farion1231/cc-switch/issues/7160)）：部分中转服务不返回模型名，现在会显示为 `unknown`，也不会再和路由记录的同一次请求重复计算。已经导入的空白记录不会改动。\n\n## Skills 与 MCP\n\n- **Skill 导入到一半失败，留下不完整的文件**：以前再次导入会提示成功，实际缺了文件，同一批的其他 Skill 也不会继续导入。现在失败的 Skill 不会留下残缺文件，其余的照常导入，并提示是哪个文件出了问题。\n- **更新 Skill 可能丢失自己添加的文件**：更新前的备份失败时，以前仍会继续替换。现在会停止更新，保留原来的文件。\n- **Skill 复制中断后，残留文件一直占用空间**（见 [#11202](https://github.com/farion1231/cc-switch/issues/11202)）：复制大型 Skill 时退出 CC Switch，会在应用的 Skills 目录里留下临时文件夹，有用户因此多占了 4.6 GB。现在启动时会自动清理超过 24 小时的残留。\n- **粘贴网址就能添加 MCP**（见 [#11207](https://github.com/farion1231/cc-switch/issues/11207)）：教程里只给了一个 MCP 网址时，把它粘贴到「粘贴配置」里就会自动填好，补上名称即可添加。\n\n## 应用与其他\n\n- **OpenCode Go 用于 Claude Code 自动模式时，工具调用被拦下**（[#11196](https://github.com/farion1231/cc-switch/pull/11196)，修复 [#11193](https://github.com/farion1231/cc-switch/issues/11193)）：经路由或聚合使用时，自动模式的安全检查可能因为模型思考太久而得不到结果。现在这一步会关闭思考，平时的对话不受影响。\n- **升级会覆盖 mise 安装的工具**（见 [#11194](https://github.com/farion1231/cc-switch/issues/11194)）：用 mise 安装的 DeepSeek Harness 等工具，在「应用」页升级后，mise 里的版本号会和实际版本对不上。现在这些工具只由 mise 升级和卸载。已经对不上的，用 mise 重新安装一次即可。\n- **托盘里看不到 ChatGPT 工作区名称**（见 [#11023](https://github.com/farion1231/cc-switch/issues/11023)）：同一邮箱有多个工作区时，如果卡片名称较长，工作区名称会被省略掉。现在会优先显示工作区名称。\n- **编辑 Pi 提示词模板后，模板失效**（[#11204](https://github.com/farion1231/cc-switch/pull/11204)）：描述使用 `|-`、`>-` 这类多行写法时，列表里会显示成 `|-`，编辑保存还会破坏文件格式，现已修复。\n\n---\n\n## 致谢\n\n感谢以下贡献者：\n\n- 年度报告：@funkpopo（做出第一版年度报告，并实现供应商单独设置代理）、@Owlbay（重新设计报告页面和海报，补上作息、命令和提交等统计）\n- 代理与路由：@YUZHEthefool（发现并修复供应商代理的多处遗漏）、@allenxu09（修复 OpenCode Go 下的自动模式）\n- 用量与 Pi：@qiushi-dev（发现并修复价格无法保存）、@jadelike-wine（发现并修复 Pi 模板的多行描述）\n\n感谢以下用户报告问题、提出需求和提供线索：\n\n- 年度报告：@Philoovoo（提出年度总结报告）、@syxscott（更早提交过一版年度报告，并最先做了按小时汇总用量）\n- 供应商代理：@zkaifan（提出内网和外网供应商要走不同的代理）、@eiffelcn（提出为每个供应商选择各自的代理）、@AutumnNazi（提出按供应商设置是否走代理）、@chu0119（说明只有开关不够，需要各填各的地址）、@ximigoo（提出只让不稳定的供应商走代理）、@xiuluoshendaren（提出按供应商或应用设置代理）、@kirin233x（提出不同供应商使用不同代理）、@yywangvr（整理了按供应商和按应用设置代理的使用场景）\n- 用量统计：@lianzhichao（发现 Qoder 命中率减半、费用偏高，并给出完整数据）、@aff1cdsd1124（定位到 Codex 压缩期间切换模型会记错用量）、@Jack11111eee（定位到空白模型名的来源，并提交了修复）\n- Skills 与 MCP：@yhpop（发现 Skill 复制中断后的残留文件）、@viorelbrisc（建议粘贴网址直接添加 MCP）\n- 应用与其他：@SinCircle（查出自动模式的检查请求耗尽输出长度，并给出对照）、@maoxiao0314（发现升级会覆盖 mise 安装的版本）、@yaoyinbear（确认工作区名称的显示效果，并发现托盘里看不到）\n\n完整的技术细节请见 [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md)。\n","mentions_count":24}
+{"id":505498183,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOPYG9FM4eIUpH","tag_name":"v4.0.67","target_commitish":"main","name":"CC Switch v4.0.67","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T14:44:41Z","updated_at":"2026-12-31T15:04:00Z","published_at":"2026-12-31T15:02:47Z","assets":[{"id":978654405,"node_id":"RA_kwDOPYG9FM46VRTF","name":"CC-Switch-v4.0.67-Linux-arm64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":105019912,"digest":"sha256:c8517f17aa40e9af93070118c5444b64efd1369fbb7735672629559597d123da","download_count":1308,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:03:09Z"},{"id":978654404,"node_id":"RA_kwDOPYG9FM46VRTE","name":"CC-Switch-v4.0.67-Linux-arm64.AppImage.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:0160f0ea0ebce75c050085b42979c1bd7bcbc3d9d9ab6cbdd3fd7cef1c9fffd2","download_count":51,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654406,"node_id":"RA_kwDOPYG9FM46VRTG","name":"CC-Switch-v4.0.67-Linux-arm64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":29789632,"digest":"sha256:d822321312b5193cb9ee113a50a9a84e2702064b22e08ece32b5f1e0335c35be","download_count":1234,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:56Z"},{"id":978654413,"node_id":"RA_kwDOPYG9FM46VRTN","name":"CC-Switch-v4.0.67-Linux-arm64.deb.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":436,"digest":"sha256:7bf04d2b9fb588809e1f1a58ff313680a783efc682695cbfc400d7554e6068be","download_count":48,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654402,"node_id":"RA_kwDOPYG9FM46VRTC","name":"CC-Switch-v4.0.67-Linux-arm64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":29795692,"digest":"sha256:d6df576e8e182bea9bcc275fb696e89ba0f2aa8615461d41e3161f1829632e3b","download_count":83,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654409,"node_id":"RA_kwDOPYG9FM46VRTJ","name":"CC-Switch-v4.0.67-Linux-arm64.rpm.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:dc3c29ae5dfaa44916c635dda461b73197571efc0e9569fce60119cb5995b506","download_count":44,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654423,"node_id":"RA_kwDOPYG9FM46VRTX","name":"CC-Switch-v4.0.67-Linux-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":104811000,"digest":"sha256:5fd801f436cab601a9b184d096ce065078eae6d23303e1210b95c6d8ea6b76af","download_count":1356,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:03:03Z"},{"id":978654412,"node_id":"RA_kwDOPYG9FM46VRTM","name":"CC-Switch-v4.0.67-Linux-x86_64.AppImage.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:99e9428b09c219f9dd2ef574b7448b7d673736ddd2af3ece2f4c4cdc1dfe26b9","download_count":44,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654414,"node_id":"RA_kwDOPYG9FM46VRTO","name":"CC-Switch-v4.0.67-Linux-x86_64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":27159540,"digest":"sha256:fc0ee230b6b1677ce7420b8b0852416ef81236bb6715ae91db0b0881827cccc6","download_count":2088,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654415,"node_id":"RA_kwDOPYG9FM46VRTP","name":"CC-Switch-v4.0.67-Linux-x86_64.deb.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":436,"digest":"sha256:fcc404748ee02b6f0cc5d0fd91cd896fa66a4f5a3a870ca8ca76835cd58d4662","download_count":57,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654408,"node_id":"RA_kwDOPYG9FM46VRTI","name":"CC-Switch-v4.0.67-Linux-x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-redhat-package-manager","state":"uploaded","size":27165574,"digest":"sha256:6e1aa581b684663efa2e6e43d796b109d03992684bd94dab8805b3bd47f00e2f","download_count":109,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654410,"node_id":"RA_kwDOPYG9FM46VRTK","name":"CC-Switch-v4.0.67-Linux-x86_64.rpm.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:07148543536441946355ef059e77a98d32848dcdd7d94de168bb803c8a66c3ac","download_count":38,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654586,"node_id":"RA_kwDOPYG9FM46VRV6","name":"CC-Switch-v4.0.67-macOS.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":53446266,"digest":"sha256:ecbd8626c80b88962cf1178eea88654a99b7a9109313ad081f61ca8b49167465","download_count":46234,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:55Z"},{"id":978654609,"node_id":"RA_kwDOPYG9FM46VRWR","name":"CC-Switch-v4.0.67-macOS.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54754554,"digest":"sha256:d1e29a3f0ef6c1f732e0966e4530bc3becb9ac24a4ea2440173d3a4314e074bc","download_count":573,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:03:06Z"},{"id":978654417,"node_id":"RA_kwDOPYG9FM46VRTR","name":"CC-Switch-v4.0.67-macOS.tar.gz.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":428,"digest":"sha256:39fa3a27a18277d674cea8be334dc564f13beda137b8acc6edac3c6cf91723a6","download_count":42,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654711,"node_id":"RA_kwDOPYG9FM46VRX3","name":"CC-Switch-v4.0.67-macOS.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":53649120,"digest":"sha256:eca425c6176bbfe4306cb696c882dba704a7f77dbb649286ddf83b80434a8b0d","download_count":346,"created_at":"2026-12-31T15:02:53Z","updated_at":"2026-12-31T15:02:55Z"},{"id":978654476,"node_id":"RA_kwDOPYG9FM46VRUM","name":"CC-Switch-v4.0.67-Windows-arm64-Portable.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":21046956,"digest":"sha256:7db5c96a22c9c83ca40b0a90d0f3040fe9eb251bfb9a15c3fe893dd13e9ac5df","download_count":363,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:59Z"},{"id":978654578,"node_id":"RA_kwDOPYG9FM46VRVy","name":"CC-Switch-v4.0.67-Windows-arm64.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":21032960,"digest":"sha256:9132fca9c50b8642d0ef84c61af099c90fe42e63e9320d59989c41a416ebd66c","download_count":1892,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:52Z"},{"id":978654418,"node_id":"RA_kwDOPYG9FM46VRTS","name":"CC-Switch-v4.0.67-Windows-arm64.msi.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":444,"digest":"sha256:ae6638f0201f06f9061138f534cfcd2c868396a9de2c872920c3776df57b609e","download_count":81,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654469,"node_id":"RA_kwDOPYG9FM46VRUF","name":"CC-Switch-v4.0.67-Windows-Portable.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":21888066,"digest":"sha256:e32bc26f957fb1c865ff6ce5ca76b4d9d9c443fbf5505f1705f82af2c614720e","download_count":3156,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:51Z"},{"id":978654576,"node_id":"RA_kwDOPYG9FM46VRVw","name":"CC-Switch-v4.0.67-Windows.msi","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-msdownload","state":"uploaded","size":21729280,"digest":"sha256:41d22ee21cb89a9ace6f6b393b387c3022f24c83bfd7de5b97746d241bbcc544","download_count":9049,"created_at":"2026-12-31T15:02:51Z","updated_at":"2026-12-31T15:02:53Z"},{"id":978654416,"node_id":"RA_kwDOPYG9FM46VRTQ","name":"CC-Switch-v4.0.67-Windows.msi.sig","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/pgp-signature","state":"uploaded","size":440,"digest":"sha256:727fdb6d0b53c816da51f606b2e05ced136dbec13ecc9d89afde79456b07dd56","download_count":217,"created_at":"2026-12-31T15:02:49Z","updated_at":"2026-12-31T15:02:49Z"},{"id":978654513,"node_id":"RA_kwDOPYG9FM46VRUx","name":"latest.json","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":6026,"digest":"sha256:3cdbf3c2c73672996174fd4b4f26995718080122421cc8f929bb75347c44bc4c","download_count":20722,"created_at":"2026-12-31T15:02:50Z","updated_at":"2026-12-31T15:02:51Z"}],"body":"# CC Switch v4.0.67\n\n年底了，CC Switch 可以为你生成一份年度报告，回顾这一年用 AI 编程的情况，还能存成海报分享。供应商也可以单独设置代理了，需要代理的走代理，其他的不受影响。\n\nQoder CLI 的缓存命中率只显示一半、费用偏高，Codex 压缩时切换模型后用量记错模型，以及 Skill 导入失败后留下不完整的文件，也都修好了。\n\n**[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.67-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.67-ja.md)**\n\n---\n\n## 年度报告\n\n[#11190](https://github.com/farion1231/cc-switch/pull/11190)，实现 [#10676](https://github.com/farion1231/cc-switch/issues/10676)\n\n- **在哪里打开**：「设置 → 关于」里的「年度报告」。更新后弹出的更新摘要里也有入口。\n- **能看到什么**：全年的 Token 总量、每天的活跃情况、一天里最忙的时段、常用的工具和模型，还有 AI 替你跑了多少条命令、提交了多少次代码。最后会根据使用习惯点亮徽章、生成一段画像，语气可以选「中性」或「锐评」。\n- **分享海报**：可以保存成 PNG 或直接复制图片，有浅色和深色两种。\n- **数据只来自本机，不上传**：命令只统计类别和次数，不保存内容。\n- **统计范围**：命令、提交、MCP、Skill 等次数只包含 Claude Code 和 Codex，并且只能从还在本机的会话日志里统计。更新后第一次统计要读完这些日志，日志多时需要等一会儿。\n\n## 供应商单独设置代理\n\n[#9348](https://github.com/farion1231/cc-switch/pull/9348)、[#11197](https://github.com/farion1231/cc-switch/pull/11197)，见 [#9673](https://github.com/farion1231/cc-switch/issues/9673)\n\n编辑第三方供应商，在「代理地址」里填这家要走的代理，支持 http、https、socks5 和 socks5h，用户名和密码可选。Claude Code、Codex、Grok Build 和 Antigravity 的这一项在「高级选项」里。使用前请注意：\n\n- **全局代理优先**：「设置 → 网络」里填了全局出站代理，各家单独设置的代理就不生效。想按供应商区分，请先清空全局代理。没有单独设置的供应商跟随系统代理。\n- **直连模式下，对话不走这个代理**：它只对 CC Switch 发出的请求生效，包括经路由或聚合转发的请求、测速、获取模型列表和用量查询。直连时，Claude Code、Codex 等应用自己连接供应商；想让对话也走代理，请使用路由或聚合模式。\n\n## 用量统计\n\n- **Qoder CLI 的缓存命中率只有实际的一半，费用偏高**（见 [#11187](https://github.com/farion1231/cc-switch/issues/11187)）：使用 Anthropic 协议的供应商时，缓存的 Token 被算了两遍。更新后会自动重新扫描 Qoder 的会话日志并改正，但已经汇总成每日数据的旧记录（默认是 30 天以前的），以及会话日志已经删除的记录，不会改动。\n- **Codex 切换模型后，用量记到了新模型上**（见 [#11188](https://github.com/farion1231/cc-switch/issues/11188)）：请求还没结束就切换模型时，比如 `/compact` 压缩期间，这次用量会按新选的模型计价。现在按实际使用的模型记录。已经导入的记录不会改动。\n- **导入的模型价格无法保存**（[#11182](https://github.com/farion1231/cc-switch/pull/11182)，修复 [#11181](https://github.com/farion1231/cc-switch/issues/11181)）：从 models.dev 等来源导入的价格超过 4 位小数时，编辑后点保存没有反应。OpenClaw 供应商的模型价格也有同样的问题，都已修复。\n- **Claude Code 的用量记录里「模型」一列是空的**（见 [#7160](https://github.com/farion1231/cc-switch/issues/7160)）：部分中转服务不返回模型名，现在会显示为 `unknown`，也不会再和路由记录的同一次请求重复计算。已经导入的空白记录不会改动。\n\n## Skills 与 MCP\n\n- **Skill 导入到一半失败，留下不完整的文件**：以前再次导入会提示成功，实际缺了文件，同一批的其他 Skill 也不会继续导入。现在失败的 Skill 不会留下残缺文件，其余的照常导入，并提示是哪个文件出了问题。\n- **更新 Skill 可能丢失自己添加的文件**：更新前的备份失败时，以前仍会继续替换。现在会停止更新，保留原来的文件。\n- **Skill 复制中断后，残留文件一直占用空间**（见 [#11202](https://github.com/farion1231/cc-switch/issues/11202)）：复制大型 Skill 时退出 CC Switch，会在应用的 Skills 目录里留下临时文件夹，有用户因此多占了 4.6 GB。现在启动时会自动清理超过 24 小时的残留。\n- **粘贴网址就能添加 MCP**（见 [#11207](https://github.com/farion1231/cc-switch/issues/11207)）：教程里只给了一个 MCP 网址时，把它粘贴到「粘贴配置」里就会自动填好，补上名称即可添加。\n\n## 应用与其他\n\n- **OpenCode Go 用于 Claude Code 自动模式时，工具调用被拦下**（[#11196](https://github.com/farion1231/cc-switch/pull/11196)，修复 [#11193](https://github.com/farion1231/cc-switch/issues/11193)）：经路由或聚合使用时，自动模式的安全检查可能因为模型思考太久而得不到结果。现在这一步会关闭思考，平时的对话不受影响。\n- **升级会覆盖 mise 安装的工具**（见 [#11194](https://github.com/farion1231/cc-switch/issues/11194)）：用 mise 安装的 DeepSeek Harness 等工具，在「应用」页升级后，mise 里的版本号会和实际版本对不上。现在这些工具只由 mise 升级和卸载。已经对不上的，用 mise 重新安装一次即可。\n- **托盘里看不到 ChatGPT 工作区名称**（见 [#11023](https://github.com/farion1231/cc-switch/issues/11023)）：同一邮箱有多个工作区时，如果卡片名称较长，工作区名称会被省略掉。现在会优先显示工作区名称。\n- **编辑 Pi 提示词模板后，模板失效**（[#11204](https://github.com/farion1231/cc-switch/pull/11204)）：描述使用 `|-`、`>-` 这类多行写法时，列表里会显示成 `|-`，编辑保存还会破坏文件格式，现已修复。\n\n---\n\n## 致谢\n\n感谢以下贡献者：\n\n- 年度报告：@funkpopo（做出第一版年度报告，并实现供应商单独设置代理）、@Owlbay（重新设计报告页面和海报，补上作息、命令和提交等统计）\n- 代理与路由：@YUZHEthefool（发现并修复供应商代理的多处遗漏）、@allenxu09（修复 OpenCode Go 下的自动模式）\n- 用量与 Pi：@qiushi-dev（发现并修复价格无法保存）、@jadelike-wine（发现并修复 Pi 模板的多行描述）\n\n感谢以下用户报告问题、提出需求和提供线索：\n\n- 年度报告：@Philoovoo（提出年度总结报告）、@syxscott（更早提交过一版年度报告，并最先做了按小时汇总用量）\n- 供应商代理：@zkaifan（提出内网和外网供应商要走不同的代理）、@eiffelcn（提出为每个供应商选择各自的代理）、@AutumnNazi（提出按供应商设置是否走代理）、@chu0119（说明只有开关不够，需要各填各的地址）、@ximigoo（提出只让不稳定的供应商走代理）、@xiuluoshendaren（提出按供应商或应用设置代理）、@kirin233x（提出不同供应商使用不同代理）、@yywangvr（整理了按供应商和按应用设置代理的使用场景）\n- 用量统计：@lianzhichao（发现 Qoder 命中率减半、费用偏高，并给出完整数据）、@aff1cdsd1124（定位到 Codex 压缩期间切换模型会记错用量）、@Jack11111eee（定位到空白模型名的来源，并提交了修复）\n- Skills 与 MCP：@yhpop（发现 Skill 复制中断后的残留文件）、@viorelbrisc（建议粘贴网址直接添加 MCP）\n- 应用与其他：@SinCircle（查出自动模式的检查请求耗尽输出长度，并给出对照）、@maoxiao0314（发现升级会覆盖 mise 安装的版本）、@yaoyinbear（确认工作区名称的显示效果，并发现托盘里看不到）\n\n完整的技术细节请见 [CHANGELOG](https://github.com/farion1231/cc-switch/blob/main/CHANGELOG.md)。\n","mentions_count":24}
